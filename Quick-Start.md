@@ -24,7 +24,7 @@ dlna115 login <credential.txt>
 
 ### 修改配置文件
 
-编辑 `config-quickstart.yaml` ，将第一步导入的凭证文件的路径填写到`source`字段中。
+编辑 `config-quickstart.yaml` ，将第一步导出的凭证文件的路径填写到`source`字段中。
 
 > 路径可使用完整路径或相对主程序的路径。
 
